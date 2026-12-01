@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://miruro.ro";
+const TARGET = "https://www.xbox.com/en-us/play";
 
 
 /*
