@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://www.xbox.com/en-us/play";
+const TARGET = "https://now.gg";
 
 
 /*
