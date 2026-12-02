@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://www.csgodatabase.com/weapons/";
+const TARGET = "https://www.csgodatabase.com";
 
 
 /*
