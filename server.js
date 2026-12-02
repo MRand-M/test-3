@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://now.gg";
+const TARGET = "https://wiki.playvalorant.com/en-us/";
 
 
 /*
