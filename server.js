@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://wiki.playvalorant.com/en-us/";
+const TARGET = "https://www.csgodatabase.com/weapons/";
 
 
 /*
