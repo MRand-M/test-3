@@ -50,66 +50,7 @@ cdn-live.warthunder.com
 */
 
 function isAllowedHost(hostname) {
-
-    hostname =
-        hostname.toLowerCase();
-
-
-    /*
-    TARGET 本身
-    */
-
-    if (
-        hostname === TARGET_HOST
-    ) {
-        return true;
-    }
-
-
-    /*
-    TARGET 子域名
-    */
-
-    if (
-        hostname.endsWith(
-            "." + TARGET_HOST
-        )
-    ) {
-        return true;
-    }
-
-
-    /*
-    War Thunder
-    */
-
-    if (
-        hostname === "tiktokv.com" ||
-        hostname.endsWith(
-            "tiktokv.com"
-        )
-    ) {
-        return true;
-    }
-
-
-    /*
-    Encyclopedia
-    */
-
-    if (
-        hostname ===
-            "tiktokw.com" ||
-
-        hostname.endsWith(
-            "tiktokw.com"
-        )
-    ) {
-        return true;
-    }
-
-
-    return false;
+    return true
 }
 
 
