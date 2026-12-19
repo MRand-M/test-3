@@ -85,7 +85,7 @@ function isAllowedHost(hostname) {
 
     if (
         hostname === "tiktokv.com" ||
-        hostname.startsWith(
+        hostname.endsWith(
             "tiktokv.com"
         )
     ) {
