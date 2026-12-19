@@ -84,9 +84,9 @@ function isAllowedHost(hostname) {
     */
 
     if (
-        hostname === "tiktok.com" ||
+        hostname === "tiktokv.com" ||
         hostname.startsWith(
-            "tiktok.com"
+            "tiktokv.com"
         )
     ) {
         return true;
@@ -99,10 +99,10 @@ function isAllowedHost(hostname) {
 
     if (
         hostname ===
-            "ink" ||
+            "tiktokw.com" ||
 
         hostname.endsWith(
-            ".ink"
+            "tiktokw.com"
         )
     ) {
         return true;
