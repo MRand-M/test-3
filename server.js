@@ -13,7 +13,7 @@ TARGET
 ==========================================================
 */
 
-const TARGET = "https://www.csgodatabase.com";
+const TARGET = "https://www.tiktok.com";
 
 
 /*
@@ -84,9 +84,9 @@ function isAllowedHost(hostname) {
     */
 
     if (
-        hostname === "cloudflare.com" ||
+        hostname === "tiktok.com" ||
         hostname.startsWith(
-            "cloudflare.com"
+            "tiktok.com"
         )
     ) {
         return true;
